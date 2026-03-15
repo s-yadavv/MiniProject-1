@@ -1,0 +1,49 @@
+# Windows
+Thumbs.db
+Desktop.ini
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+mpenv/
+pyvenv.cfg
+pip-log.txt
+
+# ML artifacts
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.onnx
+*.pt
+*.pth
+*.sav
+
+# Data (large / raw)
+*.csv
+*.zip
+*.gz
+*.tar
+/data/
+/datasets/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
